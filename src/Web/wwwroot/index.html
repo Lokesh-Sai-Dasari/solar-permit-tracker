@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chicago solar permits</title><link rel="stylesheet" href="app.css"></head><body>
+<header><h1>Chicago solar permits</h1><p id="summary">Loading…</p></header>
+<main>
+<section aria-labelledby="h-time"><h2 id="h-time">Days from application to permit</h2><div id="chart"></div>
+<p class="key"><span class="sw mid"></span>Typical permit (median) <span class="sw slow"></span>Slowest tenth take longer than this</p></section>
+<section aria-labelledby="h-list"><h2 id="h-list">Permits</h2>
+<form id="filters">
+<label>Search <input name="q" type="search" placeholder="Permit number or text"></label>
+<label>Year <select name="year"><option value="">All</option></select></label>
+<label>Smallest size, kW <input name="minKw" type="number" min="0" step="0.5"></label>
+<label>Battery <select name="battery"><option value="">Any</option><option value="true">Yes</option><option value="false">None listed</option></select></label>
+<label>Size check <select name="warning"><option value="">Any</option><option value="true">Needs a look</option></select></label>
+<label>Order <select name="sort"><option value="newest">Newest</option><option value="largest">Largest</option><option value="slowest">Slowest</option></select></label>
+</form>
+<div class="scroll"><table><thead><tr><th>Permit</th><th>Issued</th><th class="n">Days</th><th class="n">Panels, kW</th><th class="n">Battery, kWh</th><th>Status</th></tr></thead><tbody id="rows"></tbody></table></div>
+<nav><button id="prev">Previous</button><span id="where" aria-live="polite"></span><button id="next">Next</button></nav></section>
+</main>
+<dialog id="detail" aria-labelledby="d-title"><button class="close" aria-label="Close">×</button><h2 id="d-title"></h2><p id="d-text"></p><dl id="d-facts"></dl>
+<h3>Notes</h3><ul id="d-notes"></ul><form id="note"><label>Add a note <textarea name="text" maxlength="500" required rows="2"></textarea></label><button>Save note</button><p id="note-error" role="alert"></p></form></dialog>
+<script src="app.js"></script></body></html>

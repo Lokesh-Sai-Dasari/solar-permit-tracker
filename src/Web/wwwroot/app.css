@@ -1,0 +1,11 @@
+:root{--ink:#1c2526;--soft:#5a6668;--line:#d9dfdd;--bg:#fbfcfa;--mid:#c2570c;--slow:#f0d3bd;--link:#0b5c63}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+header,main{max-width:1040px;margin:0 auto;padding:0 20px}header{padding-top:36px}h1{font-size:30px;margin:0;letter-spacing:-.01em}header p{color:var(--soft);margin:6px 0 0;max-width:68ch}
+section{margin:36px 0}h2{font-size:19px;margin:0 0 12px}.key{font-size:14px;color:var(--soft)}.sw{display:inline-block;width:12px;height:12px;border-radius:2px;margin:0 6px 0 0;vertical-align:-1px}.sw.slow{margin-left:18px}.mid{background:var(--mid);fill:var(--mid)}.slow{background:var(--slow);fill:var(--slow)}
+svg{width:100%;height:auto;display:block}svg text{font:12px system-ui,sans-serif;fill:var(--soft)}svg .v{fill:var(--ink);font-weight:600}
+#filters{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:12px}label{font-size:13px;color:var(--soft);display:grid;gap:4px}input,select,textarea,button{font:inherit;color:var(--ink);background:#fff;border:1px solid #aeb8b6;border-radius:6px;padding:7px 10px}input[type=number]{width:9em}
+button{cursor:pointer}button:hover:not(:disabled){border-color:var(--link)}button:disabled{opacity:.45;cursor:default}:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th{font-size:13px;color:var(--soft);text-align:left;font-weight:500}th,td{padding:9px 12px 9px 0;border-bottom:1px solid var(--line);white-space:nowrap}.n{text-align:right;padding-right:28px}
+.open{border:0;background:none;padding:0;color:var(--link);text-decoration:underline;text-underline-offset:3px}.warn{color:#9a3412;font-size:13px}
+nav{display:flex;gap:14px;align-items:center;margin-top:14px;color:var(--soft)}
+dialog{border:1px solid var(--line);border-radius:10px;max-width:620px;width:calc(100% - 32px);padding:24px}dialog::backdrop{background:#1c252688}.close{float:right;border:0;font-size:22px;line-height:1;background:none}dl{display:grid;grid-template-columns:auto 1fr;gap:4px 18px}dt{color:var(--soft)}dd{margin:0}#d-notes{padding-left:18px}#note{display:grid;gap:10px;justify-items:start}#note label{width:100%}#note-error{color:#9a3412;margin:0}
