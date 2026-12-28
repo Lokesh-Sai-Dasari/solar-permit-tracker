@@ -2,8 +2,6 @@
 
 Before solar panels go on a roof, the installer needs a permit from the city, and how long that takes decides when the job can start. Chicago publishes every permit it issues. This web app collects the ones for solar panels, reads the system size out of the free text, shows how long permits take, and lets a team search them and keep notes.
 
-Built with AI pair-programming (Claude Code); I reviewed and ran it.
-
 ![The app](docs/app.png)
 
 ## What it found (13,314 permits, data to 23 December 2026)
